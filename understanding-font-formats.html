@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding-font-formats</title>
+    <style>
+body {
+    font-family: arial, sans-serif;
+    background: #f8f8f8;
+    margin:0;
+    padding:30px;
+    color:#777;
+}
+.container {
+    width:900px;
+    margin: auto;
+    background: white;
+    padding:20px;
+}
+.title {
+    font-size: 55px;
+    color:#cfcfcf;
+   letter-spacing: 5px;
+   margin-bottom: 20px;
+}
+.code-box {
+    width: 520px;
+    background: #fafafa;
+    border:1px solid #eee;
+    padding:20px;
+    position:relative;
+}
+.label {
+    position:absolute;
+    top:10px;
+    left:10px;
+    background: #ff6fa8;
+    color:white;
+    padding: 5px,12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.file-name {
+    margin-left: 80px;
+    color:#999;
+    font-size: 14px;
+}
+.code {
+    margin-top: 20px;
+    color:#f08bb0;
+    line-height: 1.8;
+    font-size: 18px;
+    white-space: pre-line;
+}
+.table-title {
+    display:flex;
+    justify-content: space-between;
+    width:650px;
+    color:#f08bb0;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+table {
+   width:650px;
+   border-color: collapse;
+   font-size: 22px;    
+}
+th,td {
+    padding:10px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+th:first-child,
+td:first-child{
+    text-align: left;
+}
+.dot {
+    width:18px;
+    height: 18px;
+    background: #ff4f9a;
+    border-radius: 50%;
+    margin:auto;
+}
+.footer {
+    margin-top: 30px;
+    display:flex;
+    gap:40px;
+    color:#999;
+    line-height: 1.7;
+}
+list {
+    color:#f08bb0;
+    font-size: 35px;
+    line-height: 1.8;
+}
+@font-face {
+ font-family: 'ChunkFiveRegular';
+ src: url('fonts/chunkfive.eot');
+ src: url('fonts/chunkfive.eot?#iefix') 
+       format('embedded-opentype'),
+      url('fonts/chunkfive.woff') format('woff'),
+      url('fonts/chunkfive.ttf') 
+    format('truetype'),
+      url('fonts/chunkfive.svg#ChunkFiveRegular') 
+      format('svg');}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="title"></div>
+    <div class="code-box">
+        <div class="label"></div>
+        <div class="file-name"></div>
+        <div class="code"></div>
+    </div>
+    </div>
+    <div class="table-title">
+        <div>BROWSER</div>
+        <di>FORMAT</di>
+        </div>
+    <TABLE>
+        <tr>
+            <th>
+                <th></th>
+                <th>eot</th>
+                <th>woff</th>
+                <th>ttf/otf</th>
+                <th>svg</th>
+            </th>
+        </tr>
+        <tr>
+            <td>Chrome (all)</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td><div class="dot"></div>
+    </tr>
+        <td>Chrome 6</td>
+        <td></td>
+        <td><div class="dot"></div></td>
+        <td><div class="dot"></div></td>
+        <Td><div class="dot"></div></Td>
+    </tr>
+    <tr>
+        <td>Firefox 3.5+</td>
+        <td></td>
+        <td></td>
+        <td><div class="dot"></div></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>firefox 3.6+</td>
+        <td></td>
+        <td></td>
+        <td><div class="dot"></div></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td> IeE 5-8</td>
+        <td><div class="dot"></div></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>IE 9+</td>
+        <td><div class="dot"></div></td>
+        <td><div class="dot"></div></td>
+        <td><div class="dot"></div></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>opera 10+</td>
+        <td></td>
+        <td></td>
+        <td><div class="dot"></div></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Safari 3.1+</td>
+        <td></td>
+        <td></td>
+        <td><div class="dot"></div></td>
+        <td><div class="dot"></div></td>
+    </tr>
+    <tr>
+        <td>IOS 4.2+</td>
+        <td></td>
+        <td></td>
+        <td><div class="dot"></div></td>
+        <td><div class="dot"></div></td>
+    </tr>
+
+    </TABLE>
+    </div>
+</div>
+</body>
+</html>

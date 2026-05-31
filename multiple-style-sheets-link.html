@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multiple-style-sheets-link</title>
+    <style>
+body {
+    width:750px;
+    margin:0 auto;
+    background-color: #fff;
+    font-family: Arial, verdana, sans-serif;
+    color:#665544;
+}       
+table {
+    width:600px;
+}
+td,th {
+    border:1px solid #0088dd;
+    padding:15px;
+    text-align: left;
+}
+th {
+    background-color: #0088dd;
+    color:#fff;
+    font-weight:normal ;
+}
+tr.even {
+    background-color:#eeef;
+}
+tr:hover {
+    background-color:#c3e6e5;
+}
+h1,h2,h3 {
+    font-family:  Georgia, Times, serif;
+}
+h1 {
+    font-family: Georgia, Times, serif;
+    color:#665544;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+h2 {
+    font-family: Georgia, Times, serif;
+    color:#665544;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing:0.1em;
+    margin-top: 20px;
+}
+h3 {
+    font-family: Georgia, Times, serif;
+    color:#665544;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+p {
+    font-family: Arial,verdana sans-serif;
+    line-height:1.4em ;
+}
+    </style>
+</head>
+<body>
+
+<h1>Central Park Bike Hire</h1>
+<p> Rent a bicycle to ride around central park:</p>
+
+<table>
+    <tr>
+        <th>
+            <th>Per Hour</th>
+            <th>Per Day</th>
+    </tr>
+    <tr>
+        <td>Cruiser</td>
+        <td>$9</td>
+        <td>$45</td>
+    </tr>
+    <tr class="even">
+        <td>21 Speed</td>
+        <td>$15</td>
+        <td>$50</td>
+    </tr>
+</table>
+<H2>WHERE AND WHEN</H2>
+<H3>Loeb Boathouse</H3>
+<p>From april to november bicycle are available on first serve basis for riding in central park.</p>
+
+<h2>DEPOSITS</h2>
+<H3>Cash or credit card</H3>
+<p>A $200 deposit is required for the hire of any of our bicycle.</p>
+</body>
+</html>

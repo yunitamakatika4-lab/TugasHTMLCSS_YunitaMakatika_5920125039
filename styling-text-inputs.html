@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>styling-text-inputs</title>
+    <style>
+    input { 
+        font-size: 120%; 
+        color: #5a5854; 
+        background-color: #f2f2f2; 
+        border: 1px solid #bdbdbd; 
+        border-radius: 5px; 
+        padding: 5px 5px 5px 30px; 
+        background-repeat: no-repeat; 
+        background-position: 8px 9px; 
+        display: block; 
+        margin-bottom: 10px;} 
+    input:focus {
+        background-color: #ffffff; 
+        border: 1px solid #b1e1e4;}     
+    input#email { 
+        background-image: url("email.jpeg");} 
+    input#twitter { 
+        background-image: url("twiter.jpeg");} 
+    input#web {
+        background-image: url("web.jpeg");}    
+    </style>
+</head>
+<body>
+    <form>
+        <input type="text" id="email"placeholder="">
+        <input type="text" id="twitter"placeholder="">
+        <input type="text" id ="web" placeholder="">  
+      </form>
+</body>
+</html>
